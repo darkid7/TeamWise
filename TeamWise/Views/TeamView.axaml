@@ -1,0 +1,58 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:TeamWise.ViewModels"
+             xmlns:models="using:TeamWise.Models"
+             xmlns:services="using:TeamWise.Services"
+             mc:Ignorable="d"
+             d:DesignHeight="400" d:DesignWidth="600"
+             x:Class="TeamWise.Views.TeamView"
+             x:DataType="vm:TeamViewModel">
+    
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        
+        <!-- Header -->
+        <TextBlock Grid.Row="0" Text="{Binding TeamManagement, Source={x:Static services:LocalizationService.Instance}}" 
+                   FontSize="24" FontWeight="Bold" Margin="0,0,0,20"/>
+        
+        <!-- Team Members List -->
+        <ListBox Grid.Row="1" ItemsSource="{Binding TeamMembers}" SelectedItem="{Binding SelectedTeamMember}"
+                 Margin="0,0,0,10">
+            <ListBox.ItemTemplate>
+                <DataTemplate x:DataType="models:TeamMember">
+                    <StackPanel Margin="10" Orientation="Horizontal" Spacing="15">
+                        <StackPanel>
+                            <TextBlock Text="{Binding Name}" FontSize="16" FontWeight="Bold"/>
+                            <TextBlock Text="{Binding Email}" FontSize="12" Foreground="Gray"/>
+                        </StackPanel>
+                        <Border Background="LightBlue" CornerRadius="10" Padding="8,4">
+                            <TextBlock Text="{Binding RoleName}" FontSize="12" FontWeight="SemiBold"/>
+                        </Border>
+                        <CheckBox IsChecked="{Binding IsActive}" 
+                                  Content="{Binding Active, Source={x:Static services:LocalizationService.Instance}}" 
+                                  VerticalAlignment="Center"
+                                  IsEnabled="False"/>
+                    </StackPanel>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+        
+        <!-- Buttons -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Spacing="10">
+            <Button Content="{Binding AddMember, Source={x:Static services:LocalizationService.Instance}}" 
+                    Click="AddMember_Click" MinWidth="100" HorizontalContentAlignment="Center"/>
+            <Button Content="{Binding EditMember, Source={x:Static services:LocalizationService.Instance}}" 
+                    Click="EditMember_Click" MinWidth="100" HorizontalContentAlignment="Center"
+                    IsEnabled="{Binding CanEditDelete}"/>
+            <Button Content="{Binding DeleteMember, Source={x:Static services:LocalizationService.Instance}}" 
+                    Click="DeleteMember_Click" MinWidth="100" HorizontalContentAlignment="Center"
+                    IsEnabled="{Binding CanEditDelete}"/>
+        </StackPanel>
+    </Grid>
+</UserControl>

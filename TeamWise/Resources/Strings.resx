@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="AppTitle" xml:space="preserve">
+    <value>TeamWise</value>
+  </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>Dashboard</value>
+  </data>
+  <data name="Orders" xml:space="preserve">
+    <value>Orders</value>
+  </data>
+  <data name="Team" xml:space="preserve">
+    <value>Team</value>
+  </data>
+  <data name="TeamManagement" xml:space="preserve">
+    <value>Team Management</value>
+  </data>
+  <data name="AddMember" xml:space="preserve">
+    <value>Add Member</value>
+  </data>
+  <data name="EditMember" xml:space="preserve">
+    <value>Edit Member</value>
+  </data>
+  <data name="DeleteMember" xml:space="preserve">
+    <value>Delete Member</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="Role" xml:space="preserve">
+    <value>Role</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Active</value>
+  </data>
+  <data name="AddTeamMember" xml:space="preserve">
+    <value>Add Team Member</value>
+  </data>
+  <data name="EditTeamMember" xml:space="preserve">
+    <value>Edit Team Member</value>
+  </data>
+  <data name="ActiveTeamMember" xml:space="preserve">
+    <value>Active Team Member</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="English" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="Romanian" xml:space="preserve">
+    <value>Romanian</value>
+  </data>
+  <data name="ChangeLanguage" xml:space="preserve">
+    <value>Change Language</value>
+  </data>
+  <data name="RoleManager" xml:space="preserve">
+    <value>Manager</value>
+</data>
+<data name="RoleManagerDescription" xml:space="preserve">
+    <value>Team manager with full access</value>
+</data>
+<data name="RoleMember" xml:space="preserve">
+    <value>Member</value>
+</data>
+<data name="RoleMemberDescription" xml:space="preserve">
+    <value>Regular team member</value>
+</data>
+<data name="RoleAdmin" xml:space="preserve">
+    <value>Admin</value>
+</data>
+<data name="RoleAdminDescription" xml:space="preserve">
+    <value>System administrator</value>
+</data>
+<data name="Settings" xml:space="preserve">
+    <value>Settings</value>
+</data>
+<data name="LanguageSettings" xml:space="preserve">
+    <value>Language Settings</value>
+</data>
+<data name="MoreSettingsComing" xml:space="preserve">
+    <value>More settings coming soon...</value>
+</data>
+<data name="OrderTitle" xml:space="preserve">
+    <value>Order Title</value>
+</data>
+<data name="OrderDescription" xml:space="preserve">
+    <value>Description</value>
+</data>
+<data name="OrderAmount" xml:space="preserve">
+    <value>Amount</value>
+</data>
+<data name="OrderDueDate" xml:space="preserve">
+    <value>Due Date</value>
+</data>
+<data name="OrderStatus" xml:space="preserve">
+    <value>Status</value>
+</data>
+<data name="OrderAssignedTo" xml:space="preserve">
+    <value>Assigned To</value>
+</data>
+<data name="OrderCustomerName" xml:space="preserve">
+    <value>Customer Name</value>
+</data>
+<data name="OrderCustomerEmail" xml:space="preserve">
+    <value>Customer Email</value>
+</data>
+<data name="AddOrder" xml:space="preserve">
+    <value>Add Order</value>
+</data>
+<data name="EditOrder" xml:space="preserve">
+    <value>Edit Order</value>
+</data>
+<data name="DeleteOrder" xml:space="preserve">
+    <value>Delete Order</value>
+</data>
+<data name="OrderManagement" xml:space="preserve">
+    <value>Order Management</value>
+</data>
+<data name="Unassigned" xml:space="preserve">
+    <value>Unassigned</value>
+</data>
+<data name="StatusPending" xml:space="preserve">
+    <value>Pending</value>
+</data>
+<data name="StatusInProgress" xml:space="preserve">
+    <value>In Progress</value>
+</data>
+<data name="StatusCompleted" xml:space="preserve">
+    <value>Completed</value>
+</data>
+<data name="StatusCancelled" xml:space="preserve">
+    <value>Cancelled</value>
+</data>
+<data name="ProgressNewOrder" xml:space="preserve">
+    <value>New Order</value>
+</data>
+<data name="ProgressPreview" xml:space="preserve">
+    <value>Preview</value>
+</data>
+<data name="ProgressInPreparation" xml:space="preserve">
+    <value>In Preparation</value>
+</data>
+<data name="ProgressInProgress" xml:space="preserve">
+    <value>In Progress</value>
+</data>
+<data name="ProgressFinalized" xml:space="preserve">
+    <value>Finalized</value>
+</data>
+<data name="ProgressShipped" xml:space="preserve">
+    <value>Shipped</value>
+</data>
+</root>

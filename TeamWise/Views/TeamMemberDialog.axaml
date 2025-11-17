@@ -1,0 +1,61 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:TeamWise.ViewModels"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:services="using:TeamWise.Services"
+        mc:Ignorable="d"
+        Width="400"
+        Height="350"
+        SizeToContent="Manual"
+        WindowStartupLocation="CenterOwner"
+        Title="{Binding Title}"
+        x:Class="TeamWise.Views.TeamMemberDialog"
+        x:DataType="vm:TeamMemberDialogViewModel">
+    
+    <Grid Margin="20" RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,*">
+        <!-- Name -->
+        <TextBlock Grid.Row="0" Text="{Binding Name, Source={x:Static services:LocalizationService.Instance}}" 
+                   FontWeight="Bold" Margin="0,0,0,5"/>
+        <TextBox Grid.Row="1" Text="{Binding Name}" 
+                 Watermark="{Binding Name, Source={x:Static services:LocalizationService.Instance}}" 
+                 Margin="0,0,0,10"/>
+        
+        <!-- Email -->
+        <TextBlock Grid.Row="2" Text="{Binding Email, Source={x:Static services:LocalizationService.Instance}}" 
+                   FontWeight="Bold" Margin="0,0,0,5"/>
+        <TextBox Grid.Row="3" Text="{Binding Email}" 
+                 Watermark="{Binding Email, Source={x:Static services:LocalizationService.Instance}}" 
+                 Margin="0,0,0,10"/>
+        
+        <!-- Role -->
+        <TextBlock Grid.Row="4" Text="{Binding Role, Source={x:Static services:LocalizationService.Instance}}" 
+                   FontWeight="Bold" Margin="0,0,0,5"/>
+        <ComboBox Grid.Row="5" 
+                  ItemsSource="{Binding Roles}" 
+                  SelectedItem="{Binding SelectedRole}"
+                  Margin="0,0,0,15">
+            <ComboBox.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Vertical" Margin="5">
+                        <TextBlock Text="{Binding Name}" FontWeight="SemiBold"/>
+                        <TextBlock Text="{Binding Description}" FontSize="10" Foreground="Gray"/>
+                    </StackPanel>
+                </DataTemplate>
+            </ComboBox.ItemTemplate>
+        </ComboBox>
+        
+        <!-- Active Checkbox -->
+        <CheckBox Grid.Row="6" 
+                  Content="{Binding ActiveTeamMember, Source={x:Static services:LocalizationService.Instance}}" 
+                  IsChecked="{Binding IsActive}" Margin="0,0,0,15"/>
+        
+        <!-- Buttons -->
+        <StackPanel Grid.Row="7" Orientation="Horizontal" HorizontalAlignment="Right" Spacing="10">
+            <Button Content="{Binding Cancel, Source={x:Static services:LocalizationService.Instance}}" 
+                    Width="80" Click="Cancel_Click"/>
+            <Button Content="{Binding Save, Source={x:Static services:LocalizationService.Instance}}" 
+                    Width="80" Click="Save_Click" IsEnabled="{Binding IsValid}"/>
+        </StackPanel>
+    </Grid>
+</Window>

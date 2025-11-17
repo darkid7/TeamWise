@@ -1,0 +1,50 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:TeamWise.ViewModels"
+             xmlns:services="using:TeamWise.Services"
+             xmlns:system="using:System.Globalization"
+             mc:Ignorable="d"
+             d:DesignHeight="400" d:DesignWidth="600"
+             x:Class="TeamWise.Views.SettingsView"
+             x:DataType="vm:SettingsViewModel">
+    
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        
+        <!-- Header -->
+        <TextBlock Grid.Row="0" Text="{Binding Settings, Source={x:Static services:LocalizationService.Instance}}" 
+                   FontSize="24" FontWeight="Bold" Margin="0,0,0,20"/>
+        
+        <!-- Language Settings -->
+        <StackPanel Grid.Row="1" Orientation="Vertical" Spacing="10" Margin="0,0,0,20">
+            <TextBlock Text="{Binding LanguageSettings, Source={x:Static services:LocalizationService.Instance}}" 
+                       FontSize="16" FontWeight="SemiBold"/>
+            
+            <StackPanel Orientation="Horizontal" Spacing="15">
+                <TextBlock Text="{Binding Language, Source={x:Static services:LocalizationService.Instance}}" 
+                           VerticalAlignment="Center" Width="80"/>
+                <ComboBox ItemsSource="{Binding AvailableCultures, Source={x:Static services:LocalizationService.Instance}}"
+                          SelectedItem="{Binding CurrentCulture, Source={x:Static services:LocalizationService.Instance}}"
+                          Width="120">
+                    <ComboBox.ItemTemplate>
+                        <DataTemplate x:DataType="system:CultureInfo">
+                            <TextBlock Text="{Binding Name}"/>
+                        </DataTemplate>
+                    </ComboBox.ItemTemplate>
+                </ComboBox>
+            </StackPanel>
+        </StackPanel>
+
+        <!-- Future Settings Area -->
+        <StackPanel Grid.Row="2" Orientation="Vertical" Spacing="10">
+            <TextBlock Text="{Binding MoreSettingsComing, Source={x:Static services:LocalizationService.Instance}}" 
+                       FontSize="14" Foreground="Gray"/>
+        </StackPanel>
+    </Grid>
+</UserControl>

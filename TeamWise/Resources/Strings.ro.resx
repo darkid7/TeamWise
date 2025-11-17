@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="AppTitle" xml:space="preserve">
+    <value>TeamWise</value>
+  </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>Panou Control</value>
+  </data>
+  <data name="Orders" xml:space="preserve">
+    <value>Comenzi</value>
+  </data>
+  <data name="Team" xml:space="preserve">
+    <value>Echipă</value>
+  </data>
+  <data name="TeamManagement" xml:space="preserve">
+    <value>Management Echipă</value>
+  </data>
+  <data name="AddMember" xml:space="preserve">
+    <value>Adaugă Membru</value>
+  </data>
+  <data name="EditMember" xml:space="preserve">
+    <value>Modifică Membru</value>
+  </data>
+  <data name="DeleteMember" xml:space="preserve">
+    <value>Șterge Membru</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Salvează</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Anulează</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Nume</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="Role" xml:space="preserve">
+    <value>Rol</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Activ</value>
+  </data>
+  <data name="AddTeamMember" xml:space="preserve">
+    <value>Adaugă Membru Echipă</value>
+  </data>
+  <data name="EditTeamMember" xml:space="preserve">
+    <value>Modifică Membru Echipă</value>
+  </data>
+  <data name="ActiveTeamMember" xml:space="preserve">
+    <value>Membru Activ Echipă</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Limbă</value>
+  </data>
+  <data name="English" xml:space="preserve">
+    <value>Engleză</value>
+  </data>
+  <data name="Romanian" xml:space="preserve">
+    <value>Română</value>
+  </data>
+  <data name="ChangeLanguage" xml:space="preserve">
+    <value>Schimbă Limba</value>
+  </data>
+  <data name="RoleManager" xml:space="preserve">
+    <value>Manager</value>
+</data>
+<data name="RoleManagerDescription" xml:space="preserve">
+    <value>Manager de echipă cu acces complet</value>
+</data>
+<data name="RoleMember" xml:space="preserve">
+    <value>Membru</value>
+</data>
+<data name="RoleMemberDescription" xml:space="preserve">
+    <value>Membru obișnuit al echipei</value>
+</data>
+<data name="RoleAdmin" xml:space="preserve">
+    <value>Administrator</value>
+</data>
+<data name="RoleAdminDescription" xml:space="preserve">
+    <value>Administrator de sistem</value>
+</data>
+<data name="Settings" xml:space="preserve">
+    <value>Setări</value>
+</data>
+<data name="LanguageSettings" xml:space="preserve">
+    <value>Setări Limbă</value>
+</data>
+<data name="MoreSettingsComing" xml:space="preserve">
+    <value>Mai multe setări în curând...</value>
+</data>
+<data name="OrderTitle" xml:space="preserve">
+    <value>Titlu Comandă</value>
+</data>
+<data name="OrderDescription" xml:space="preserve">
+    <value>Descriere</value>
+</data>
+<data name="OrderAmount" xml:space="preserve">
+    <value>Sumă</value>
+</data>
+<data name="OrderDueDate" xml:space="preserve">
+    <value>Data Limita</value>
+</data>
+<data name="OrderStatus" xml:space="preserve">
+    <value>Status</value>
+</data>
+<data name="OrderAssignedTo" xml:space="preserve">
+    <value>Atribuit Lui</value>
+</data>
+<data name="OrderCustomerName" xml:space="preserve">
+    <value>Nume Client</value>
+</data>
+<data name="OrderCustomerEmail" xml:space="preserve">
+    <value>Email Client</value>
+</data>
+<data name="AddOrder" xml:space="preserve">
+    <value>Adaugă Comandă</value>
+</data>
+<data name="EditOrder" xml:space="preserve">
+    <value>Modifică Comandă</value>
+</data>
+<data name="DeleteOrder" xml:space="preserve">
+    <value>Șterge Comandă</value>
+</data>
+<data name="OrderManagement" xml:space="preserve">
+    <value>Management Comenzi</value>
+</data>
+<data name="Unassigned" xml:space="preserve">
+    <value>Neatribuit</value>
+</data>
+<data name="StatusPending" xml:space="preserve">
+    <value>În Așteptare</value>
+</data>
+<data name="StatusInProgress" xml:space="preserve">
+    <value>În Progres</value>
+</data>
+<data name="StatusCompleted" xml:space="preserve">
+    <value>Finalizată</value>
+</data>
+<data name="StatusCancelled" xml:space="preserve">
+    <value>Anulată</value>
+</data>
+<data name="ProgressNewOrder" xml:space="preserve">
+    <value>Comandă Nouă</value>
+</data>
+<data name="ProgressPreview" xml:space="preserve">
+    <value>Previzualizare</value>
+</data>
+<data name="ProgressInPreparation" xml:space="preserve">
+    <value>În Pregătire</value>
+</data>
+<data name="ProgressInProgress" xml:space="preserve">
+    <value>În Progres</value>
+</data>
+<data name="ProgressFinalized" xml:space="preserve">
+    <value>Finalizată</value>
+</data>
+<data name="ProgressShipped" xml:space="preserve">
+    <value>Expediată</value>
+</data>
+</root>
